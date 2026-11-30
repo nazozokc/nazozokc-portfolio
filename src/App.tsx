@@ -12,7 +12,7 @@ function App() {
         <Route
           element={
             <div>
-              <h1>Layout</h1>
+              <h1>nazozokc</h1>
               <Outlet />
             </div>
           }
