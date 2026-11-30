@@ -1,5 +1,5 @@
 .HeaderH1 {
-  position: relative;
-  top: 100px;
-  right: 50px;
+  position: absolute;
+  top: 30px;
+  left: 50px;
 }

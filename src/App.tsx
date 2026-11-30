@@ -4,6 +4,7 @@ import {
   Routes,
   Outlet,
 } from "react-router-dom";
+import "./App.css";
 
 function App() {
   return (
@@ -13,7 +14,7 @@ function App() {
           element={
             <>
               <header>
-                <h1 className="HeaderH1">nazozokc</h1>
+                <h2 className="HeaderH1">nazozokc</h2>
               </header>
               <Outlet />
             </>
