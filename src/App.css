@@ -1,3 +1,11 @@
+#root {
+  background-color: black;
+}
+
+body {
+  margin: 0;
+}
+
 .HeaderH1 {
   position: absolute;
   top: 30px;
