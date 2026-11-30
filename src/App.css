@@ -1,5 +1,6 @@
 #root {
-  background-color: black;
+  --darkmode-text-color: white;
+  --whitemode-text-color: black;
 }
 
 body {
