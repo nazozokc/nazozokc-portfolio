@@ -1,6 +1,7 @@
 import {
   BrowserRouter as Router,
   Route,
+  Link,
   Routes,
   Outlet,
 } from "react-router-dom";
@@ -13,6 +14,10 @@ function App() {
           element={
             <div>
               <h1>nazozokc</h1>
+              <Link to="/">home</Link>
+              <Link to="/about">about</Link>
+              <Link to="/works">works</Link>
+              <Link to="/blog">blog</Link>
               <Outlet />
             </div>
           }
