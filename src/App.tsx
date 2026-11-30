@@ -4,6 +4,7 @@ import {
   Routes,
   Outlet,
 } from "react-router-dom";
+import { Home } from "./pages/Home/Home.tsx";
 import "./App.css";
 
 function App() {
@@ -14,13 +15,13 @@ function App() {
           element={
             <>
               <header>
-                <h2 className="HeaderH1">nazozokc</h2>
+                <h2 className="SharedH1">nazozokc</h2>
               </header>
               <Outlet />
             </>
           }
         >
-          <Route path="/" element={<h2>Home</h2>} />
+          <Route path="/" element={<Home />} />
           <Route path="/about" element={<h2>About</h2>} />
           <Route path="/works" element={<h2>works</h2>} />
           <Route path="/blog" element={<h2>blog</h2>} />
