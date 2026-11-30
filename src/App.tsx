@@ -1,7 +1,6 @@
 import {
   BrowserRouter as Router,
   Route,
-  Link,
   Routes,
   Outlet,
 } from "react-router-dom";
@@ -12,14 +11,12 @@ function App() {
       <Routes>
         <Route
           element={
-            <div>
-              <h1>nazozokc</h1>
-              <Link to="/">home</Link>
-              <Link to="/about">about</Link>
-              <Link to="/works">works</Link>
-              <Link to="/blog">blog</Link>
+            <>
+              <header>
+                <h1 className="HeaderH1">nazozokc</h1>
+              </header>
               <Outlet />
-            </div>
+            </>
           }
         >
           <Route path="/" element={<h2>Home</h2>} />
