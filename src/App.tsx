@@ -6,7 +6,6 @@ import {
 } from "react-router-dom";
 import { Home } from "./pages/Home/Home.tsx";
 import "./App.css";
-import { useState } from "react";
 
 function App() {
   return (

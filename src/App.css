@@ -10,3 +10,11 @@ body {
   top: 30px;
   left: 50px;
 }
+
+.HeaderLinks {
+  color: var(--darkmode-header-normal-color);
+}
+
+.HeaderLinks:hover {
+  color: var(--darkmode-text-color);
+}
