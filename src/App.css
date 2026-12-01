@@ -5,6 +5,7 @@ body {
 
 .SharedH1 {
   position: absolute;
+  font-family: var(--font-sans);
   color: white;
   top: 30px;
   left: 50px;

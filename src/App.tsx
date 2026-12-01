@@ -16,6 +16,14 @@ function App() {
             <>
               <header>
                 <h2 className="SharedH1">nazozokc</h2>
+                <nav>
+                  <ul>
+                    <a href="/">ホーム</a>
+                    <a href="/about">私たちについて</a>
+                    <a href="/works">サービス</a>
+                    <a href="/blog">お問い合わせ</a>
+                  </ul>
+                </nav>
               </header>
               <Outlet />
             </>
