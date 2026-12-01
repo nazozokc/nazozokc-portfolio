@@ -1,5 +1,7 @@
 # nazozokc's portfolio
 
+React + vite + bun
+
 # About repository
 
 - this repository is nazozokc portfolio.
