@@ -13,7 +13,7 @@ body {
 
 .HeaderLinks {
   color: var(--darkmode-header-normal-color);
-  transition: all 1s ease;
+  transition: all 0.5s ease;
 }
 
 .HeaderLinks:hover {
