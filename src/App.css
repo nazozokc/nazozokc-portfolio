@@ -1,14 +1,12 @@
 body {
-  background-color: black;
+  background-color: var(--darkmode-background-color);
   margin: 0;
 }
 
 .SharedH1 {
   position: absolute;
   font-family: var(--font-sans);
-  color: white;
+  color: var(--darkmode-text-color);
   top: 30px;
   left: 50px;
 }
-
-.HeaderLinks {}
