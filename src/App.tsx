@@ -5,6 +5,7 @@ import {
   Outlet,
 } from "react-router-dom";
 import { Home } from "./pages/Home/Home.tsx";
+import { Link } from "react-router-dom";
 import "./App.css";
 
 function App() {
@@ -18,18 +19,18 @@ function App() {
                 <h2 className="SharedH1">nazozokc</h2>
                 <nav>
                   <ul>
-                    <a className="HeaderLinks" href="/">
+                    <Link className="HeaderLinks" to="/">
                       home
-                    </a>
-                    <a className="HeaderLinks" href="/about">
+                    </Link>
+                    <Link className="HeaderLinks" to="/about">
                       about
-                    </a>
-                    <a className="HeaderLinks" href="/works">
+                    </Link>
+                    <Link className="HeaderLinks" to="/works">
                       works
-                    </a>
-                    <a className="HeaderLinks" href="/blog">
+                    </Link>
+                    <Link className="HeaderLinks" to="/blog">
                       blog
-                    </a>
+                    </Link>
                   </ul>
                 </nav>
               </header>
