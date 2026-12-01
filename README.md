@@ -1,9 +1,11 @@
 # nazozokc's portfolio
 
-- All code is written by myself without AI-generated code.
-- this repository is nazozokc portfolio.
+## About repository
 
-# develop
+- this repository is nazozokc portfolio.
+- All code is written by myself without AI-generated code.
+
+# Develop
 
 ```bash
 git clone https://github.com/nazozokc/nazozokc-portfolio
