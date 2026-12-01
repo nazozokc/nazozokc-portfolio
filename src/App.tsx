@@ -9,7 +9,6 @@ import "./App.css";
 import { useState } from "react";
 
 function App() {
-  const [color, setColor] = useState("#808080");
   return (
     <Router>
       <Routes>
@@ -20,23 +19,18 @@ function App() {
                 <h2 className="SharedH1">nazozokc</h2>
                 <nav>
                   <ul>
-                    <div
-                      onMouseEnter={() => setColor("f5f5f5")}
-                      onMouseLeave={() => setColor("#808080")}
-                    >
-                      <a className="HeaderLinks" href="/">
-                        home
-                      </a>
-                      <a className="HeaderLinks" href="/about">
-                        about
-                      </a>
-                      <a className="HeaderLinks" href="/works">
-                        works
-                      </a>
-                      <a className="HeaderLinks" href="/blog">
-                        blog
-                      </a>
-                    </div>
+                    <a className="HeaderLinks" href="/">
+                      home
+                    </a>
+                    <a className="HeaderLinks" href="/about">
+                      about
+                    </a>
+                    <a className="HeaderLinks" href="/works">
+                      works
+                    </a>
+                    <a className="HeaderLinks" href="/blog">
+                      blog
+                    </a>
                   </ul>
                 </nav>
               </header>
