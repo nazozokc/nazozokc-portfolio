@@ -1,6 +1,6 @@
 # nazozokc's portfolio
 
-## About repository
+# About repository
 
 - this repository is nazozokc portfolio.
 - All code is written by myself without AI-generated code.
