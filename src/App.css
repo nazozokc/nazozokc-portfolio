@@ -17,4 +17,5 @@ body {
 
 .HeaderLinks:hover {
   color: var(--darkmode-text-color);
+  transition: all 1s ease;
 }
