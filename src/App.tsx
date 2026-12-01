@@ -18,10 +18,18 @@ function App() {
                 <h2 className="SharedH1">nazozokc</h2>
                 <nav>
                   <ul>
-                    <a href="/">ホーム</a>
-                    <a href="/about">私たちについて</a>
-                    <a href="/works">サービス</a>
-                    <a href="/blog">お問い合わせ</a>
+                    <a className="HeaderLinks" href="/">
+                      ホーム
+                    </a>
+                    <a className="HeaderLinks" href="/about">
+                      私たちについて
+                    </a>
+                    <a className="HeaderLinks" href="/works">
+                      サービス
+                    </a>
+                    <a className="HeaderLinks" href="/blog">
+                      お問い合わせ
+                    </a>
                   </ul>
                 </nav>
               </header>
