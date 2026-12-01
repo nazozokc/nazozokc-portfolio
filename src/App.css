@@ -1,8 +1,3 @@
-#root {
-  --darkmode-text-color: white;
-  --whitemode-text-color: black;
-}
-
 body {
   background-color: black;
   margin: 0;
