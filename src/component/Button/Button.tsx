@@ -1,7 +1,7 @@
 import type React from "react";
+import style from "./Button.module.css";
 
 type ButtonProps = {
-  classname?: string;
   type?: "button" | "submit" | "reset" | undefined;
   disabled?: boolean;
   onClick?: () => void;
@@ -9,19 +9,17 @@ type ButtonProps = {
 };
 
 function Button(props: ButtonProps) {
-  const { classname, type, disabled, onClick, children } = props;
+  const { type, disabled, onClick, children } = props;
 
   return (
-    <>
-      <button
-        className={classname}
-        type={type}
-        disabled={disabled}
-        onClick={onClick}
-      >
-        {children}
-      </button>
-    </>
+    <button
+      className={style.button}
+      type={type}
+      disabled={disabled}
+      onClick={onClick}
+    >
+      {children}
+    </button>
   );
 }
 
