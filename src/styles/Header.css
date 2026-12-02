@@ -1,6 +1,6 @@
 .header {
   color: var(--darkmode-text-color);
-  padding: 1rem;
+  padding: 0rem 5rem;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -29,4 +29,9 @@
 
 .nav-links li a:hover {
   color: var(--darkmode-text-color);
+}
+
+.nav-links li a.active {
+  color: var(--darkmode-text-color);
+  border-bottom: 2px solid rebeccapurple;
 }
