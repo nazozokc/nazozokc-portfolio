@@ -12,14 +12,16 @@ function Button(props: ButtonProps) {
   const { classname, type, disabled, onClick, children } = props;
 
   return (
-    <button
-      className={classname}
-      type={type}
-      disabled={disabled}
-      onClick={onClick}
-    >
-      {children}
-    </button>
+    <>
+      <button
+        className={classname}
+        type={type}
+        disabled={disabled}
+        onClick={onClick}
+      >
+        {children}
+      </button>
+    </>
   );
 }
 
