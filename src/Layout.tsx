@@ -1,27 +1,26 @@
-import { useNavigate, Outlet } from "react-router-dom";
-import Button from "./component/Button/Button.tsx";
+import { Outlet, Link } from "react-router-dom";
+import "./styles/NavLink.css";
 import "./App.css";
 
 function Layout() {
-  const navigate = useNavigate();
   return (
     <>
       <header>
         <h2 className="SharedH1">nazozokc</h2>
         <nav>
-          <ul>
-            <Button type="button" onClick={() => navigate("/")}>
-              home
-            </Button>
-            <Button type="button" onClick={() => navigate("/about")}>
-              about
-            </Button>
-            <Button type="button" onClick={() => navigate("/works")}>
-              works
-            </Button>
-            <Button type="button" onClick={() => navigate("/blog")}>
-              blog
-            </Button>
+          <ul className="navLinks">
+            <li>
+              <Link to="/">Home</Link>
+            </li>
+            <li>
+              <Link to="/about">About</Link>
+            </li>
+            <li>
+              <Link to="/works">Works</Link>
+            </li>
+            <li>
+              <Link to="/blog">Blog</Link>
+            </li>
           </ul>
         </nav>
       </header>
