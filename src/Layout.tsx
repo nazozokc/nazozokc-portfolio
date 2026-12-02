@@ -6,7 +6,7 @@ function Layout() {
   return (
     <>
       <header className="header">
-        <p className="SharedH1">nazozokc</p>
+        <p className="UserName">nazozokc</p>
         <nav>
           <ul className="nav-links">
             <li>
