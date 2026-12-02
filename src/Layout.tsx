@@ -1,14 +1,14 @@
 import { Outlet, Link } from "react-router-dom";
-import "./styles/NavLink.css";
+import "./styles/Header.css";
 import "./App.css";
 
 function Layout() {
   return (
     <>
-      <header>
-        <h2 className="SharedH1">nazozokc</h2>
+      <header className="header">
+        <p className="SharedH1">nazozokc</p>
         <nav>
-          <ul className="navLinks">
+          <ul className="nav-links">
             <li>
               <Link to="/">Home</Link>
             </li>
