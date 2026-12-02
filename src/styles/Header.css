@@ -33,5 +33,5 @@
 
 .nav-links li a.active {
   color: var(--darkmode-text-color);
-  border-bottom: 2px solid rebeccapurple;
+  border-bottom: 2px solid #cc3300;
 }
