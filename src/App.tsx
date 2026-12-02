@@ -2,13 +2,15 @@ import {
   BrowserRouter as Router,
   Route,
   Routes,
+  useNavigate,
   Outlet,
 } from "react-router-dom";
 import { Home } from "./pages/Home/Home.tsx";
-import { Link } from "react-router-dom";
+import Button from "./component/Button/Button.tsx";
 import "./App.css";
 
 function App() {
+  const navigate = useNavigate();
   return (
     <Router>
       <Routes>
@@ -19,18 +21,18 @@ function App() {
                 <h2 className="SharedH1">nazozokc</h2>
                 <nav>
                   <ul>
-                    <Link className="HeaderLinks" to="/">
+                    <Button type="button" onClick={() => navigate("/")}>
                       home
-                    </Link>
-                    <Link className="HeaderLinks" to="/about">
+                    </Button>
+                    <Button type="button" onClick={() => navigate("/about")}>
                       about
-                    </Link>
-                    <Link className="HeaderLinks" to="/works">
+                    </Button>
+                    <Button type="button" onClick={() => navigate("/works")}>
                       works
-                    </Link>
-                    <Link className="HeaderLinks" to="/blog">
+                    </Button>
+                    <Button type="button" onClick={() => navigate("/blog")}>
                       blog
-                    </Link>
+                    </Button>
                   </ul>
                 </nav>
               </header>
