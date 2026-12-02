@@ -4,7 +4,7 @@ import Layout from "./Layout.tsx";
 import Works from "./pages/Works/Works.tsx";
 import About from "./pages/About/About.tsx";
 import Blog from "./pages/Blog/Blog.tsx";
-import "./App.css";
+import "./styles/App.css";
 
 function App() {
   return (
