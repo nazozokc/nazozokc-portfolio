@@ -1,0 +1,6 @@
+.About {}
+
+.About h1 {
+  color: var(--darkmode-text-color);
+  text-align: center;
+}
