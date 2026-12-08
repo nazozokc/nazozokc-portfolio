@@ -1,3 +1,4 @@
+import Repositories from "./repos";
 import "./Works.css";
 import { useEffect } from "react";
 
@@ -10,8 +11,8 @@ function Works() {
     <>
       <div className="Works">
         <h1>Works</h1>
-
         <h2>OSS</h2>
+        <Repositories />
       </div>
     </>
   );

@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { getRepos } from "./getRepos.ts";
 import type { GetReposType } from "./type";
+import "./card.css";
 
 function Repositories() {
   const [repos, setRepos] = useState<GetReposType[]>([]);
@@ -12,9 +13,11 @@ function Repositories() {
 
   return (
     <>
-      {repos.map((data) => (
-        <h3>{data.name}</h3>
-      ))}
+      <div className="Repos">
+        {repos.map((data) => (
+          <h3>{data.name}</h3>
+        ))}
+      </div>
     </>
   );
 }
