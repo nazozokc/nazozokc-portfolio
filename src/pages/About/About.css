@@ -1,6 +1,8 @@
-.About {}
+.About {
+  text-align: center;
+}
 
 .About h1 {
   color: var(--darkmode-text-color);
-  text-align: center;
+  font-size: 40px;
 }

@@ -1,0 +1,10 @@
+.Works {
+  display: flex;
+  align-items: center;
+  text-align: center;
+}
+
+.Works h1 {
+  color: var(--darkmode-text-color);
+  font-size: 40px;
+}

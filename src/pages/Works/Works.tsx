@@ -1,3 +1,4 @@
+import "./Works.css";
 import { useEffect } from "react";
 
 function Works() {
@@ -7,7 +8,9 @@ function Works() {
 
   return (
     <>
-      <h1>Works</h1>
+      <div className="Works">
+        <h1>Works</h1>
+      </div>
     </>
   );
 }
