@@ -4,6 +4,20 @@
     "name": "dotfiles",
     "url": "https://github.com/nazozokc/dotfiles"
   },
-  {},
-  {}
+  {
+    "name": "NazoVim",
+    "url": "https://github.com/nazozokc/NazoVim"
+  },
+  {
+    "name": "subtrack",
+    "url": "https://github.com/nazozokc/subtrack"
+  },
+  {
+    "name": "typescript-calendar-lib",
+    "url": "https://github.com/nazozokc/typescript-calendar-lib"
+  },
+  {
+    "name": "nix-flake-generate",
+    "url": "https://github.com/nazozokc/nix-flake-generate"
+  }
 ]
