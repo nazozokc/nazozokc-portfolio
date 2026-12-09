@@ -1,8 +1,7 @@
 import { github } from "./github.ts";
 
-async function Repositories() {
-  const map = await github();
-
+const map = await github();
+function Repositories() {
   return (
     <>
       {map.map((data) => (
