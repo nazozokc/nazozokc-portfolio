@@ -1,4 +1,4 @@
-import Repositories from "./repos";
+import Repositories from "../../component/WorksPage/repos.tsx";
 import "./Works.css";
 import { useEffect } from "react";
 
