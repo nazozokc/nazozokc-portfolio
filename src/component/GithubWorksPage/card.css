@@ -1,0 +1,7 @@
+.GithubTitle {
+  padding: 0.5em 1em;
+  margin: 2em 0;
+  border: solid;
+  border-radius: 9px;
+  color: var(--darkmode-text-color)
+}

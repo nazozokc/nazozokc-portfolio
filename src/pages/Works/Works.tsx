@@ -1,4 +1,3 @@
-import Repositories from "../../component/WorksPage/repos.tsx";
 import "./Works.css";
 import { useEffect } from "react";
 
@@ -12,7 +11,7 @@ function Works() {
       <div className="Works">
         <h1>Works</h1>
         <h2>OSS</h2>
-        <Repositories />
+        <img src="../../assets/github/github-logo.png" />
       </div>
     </>
   );
