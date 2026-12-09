@@ -1,22 +1,26 @@
 [
-  "owner": "nazozokc",
   {
+    "owner": "nazozokc",
     "name": "dotfiles",
     "url": "https://github.com/nazozokc/dotfiles"
   },
   {
+    "owner": "nazozokc",
     "name": "NazoVim",
     "url": "https://github.com/nazozokc/NazoVim"
   },
   {
+    "owner": "nazozokc",
     "name": "subtrack",
     "url": "https://github.com/nazozokc/subtrack"
   },
   {
+    "owner": "nazozokc",
     "name": "typescript-calendar-lib",
     "url": "https://github.com/nazozokc/typescript-calendar-lib"
   },
   {
+    "owner": "nazozokc",
     "name": "nix-flake-generate",
     "url": "https://github.com/nazozokc/nix-flake-generate"
   }
