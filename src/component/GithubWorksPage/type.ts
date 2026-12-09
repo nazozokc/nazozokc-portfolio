@@ -1,6 +1,6 @@
 import { z } from "zod";
 
-const GithubSchema = z.object({
+export const GithubSchema = z.object({
   name: z.string(),
   url: z.url(),
 });
