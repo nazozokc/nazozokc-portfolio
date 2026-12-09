@@ -1,6 +1,5 @@
 .Works {
   padding: 10px 10px;
-  flex-wrap: wrap;
 }
 
 .Works h1 {
@@ -22,6 +21,18 @@
   font-size: 30px;
 }
 
-.Works .GithubCard {
+.Works .GithubCardCompo {
+  display: grid;
+  grid-template-columns: repeat(2, max-content);
+  column-gap: 40px;
+  justify-content: center;
+}
+
+.Works .GithubCardCompo .GithubCard {
   color: var(--darkmode-text-color);
+  outline: 1px solid #cccccc;
+}
+
+.Works .GithubCardCompo .GithubCard:hover {
+  border-bottom: 2px solid #cccccc;
 }
