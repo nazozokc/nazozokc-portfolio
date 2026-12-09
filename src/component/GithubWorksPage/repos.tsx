@@ -1,7 +1,15 @@
-import "./card.css";
+import { useEffect } from "react";
+import { github } from "./github.ts";
 
-function Repositories() {
-  return <></>;
+async function Repositories() {
+  const map = await github();
+  return (
+    <>
+      {map.map((data) => (
+        <p>nazozokc/{data.name}</p>
+      ))}
+    </>
+  );
 }
 
 export default Repositories;
