@@ -1,11 +1,16 @@
 import { github } from "./github.ts";
 
-async function Repositories() {
+interface RepositoriesProps {
+  color: string;
+}
+
+async function Repositories(props: RepositoriesProps) {
   const map = await github();
+
   return (
     <>
       {map.map((data) => (
-        <a href={data.url} color="white">
+        <a key={data.name} style={{ color: props.color }} href={data.url}>
           {data.name}
         </a>
       ))}
