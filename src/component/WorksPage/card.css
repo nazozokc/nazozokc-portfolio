@@ -1,5 +1,3 @@
-.Repos {}
-
-.Repos h3 {
+.GithubCard h3 {
   color: var(--darkmode-text-color)
 }
