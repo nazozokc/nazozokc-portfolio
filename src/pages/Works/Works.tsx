@@ -1,6 +1,6 @@
-import Repositories from "../../component/GithubWorksPage/repos";
+import repos from "./list.json";
 import "./Works.css";
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 
 function Works() {
   useEffect(() => {
@@ -12,8 +12,11 @@ function Works() {
       <div className="Works">
         <h1>Works</h1>
         <h2>OSS</h2>
+        <h3>Github</h3>
+        {repos.map((data) => (
+          <p className="GithubCard">{data.name}</p>
+        ))}
       </div>
-      <Repositories />
     </>
   );
 }

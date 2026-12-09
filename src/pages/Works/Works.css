@@ -12,5 +12,16 @@
 .Works h2 {
   color: var(--darkmode-text-color);
   text-align: center;
-  font-size: 40px;
+  font-size: 50px;
+}
+
+.Works h3 {
+  color: var(--darkmode-text-color);
+  padding-top: 30px;
+  text-align: center;
+  font-size: 30px;
+}
+
+.Works .GithubCard {
+  color: var(--darkmode-text-color);
 }
