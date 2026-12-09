@@ -1,4 +1,3 @@
-import { useEffect } from "react";
 import { github } from "./github.ts";
 
 async function Repositories() {
@@ -6,7 +5,9 @@ async function Repositories() {
   return (
     <>
       {map.map((data) => (
-        <p>nazozokc/{data.name}</p>
+        <a href={data.url} color="white">
+          {data.name}
+        </a>
       ))}
     </>
   );
