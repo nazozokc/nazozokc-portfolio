@@ -36,7 +36,22 @@
   },
   {
     "owner": "nazozokc",
-    "name": "samemory",
-    "url": "https://github.com/nazozokc/samemory"
+    "name": "ts-migrate-runtime",
+    "url": "https://github.com/nazozokc/ts-migrate-runtime"
+  },
+  {
+    "owner": "nazozokc",
+    "name": "schrun",
+    "url": "https://github.com/nazozokc/schrun"
+  },
+  {
+    "owner": "nazozokc",
+    "name": "x-post-save",
+    "url": "https://github.com/nazozokc/x-post-save"
+  },
+  {
+    "owner": "nazozokc",
+    "name": "wordcount.nvim",
+    "url": "https://github.com/nazozokc/wordcount.nvim"
   }
 ]
