@@ -24,6 +24,7 @@
 .Works .GithubCardCompo {
   display: grid;
   grid-template-columns: repeat(2, 200px);
+  text-decoration: none;
   gap: 50px;
   justify-content: center;
 }
