@@ -3,6 +3,12 @@ import "./styles/Header.css";
 import "./styles/App.css";
 
 function Layout() {
+  const pages = [
+    { name: "Home", link: "/" },
+    { name: "About", link: "/about" },
+    { name: "Works", link: "/works" },
+    { name: "Blog", link: "/blog" },
+  ];
   return (
     <>
       <header className="header">
@@ -11,18 +17,13 @@ function Layout() {
         </NavLink>
         <nav>
           <ul className="nav-links">
-            <li>
-              <NavLink to="/">Home</NavLink>
-            </li>
-            <li>
-              <NavLink to="/about">About</NavLink>
-            </li>
-            <li>
-              <NavLink to="/works">Works</NavLink>
-            </li>
-            <li>
-              <NavLink to="/blog">Blog</NavLink>
-            </li>
+            {pages.map((data) => (
+              <>
+                <li>
+                  <NavLink to={data.link}>{data.name}</NavLink>
+                </li>
+              </>
+            ))}
           </ul>
         </nav>
       </header>
