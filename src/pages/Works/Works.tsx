@@ -20,7 +20,7 @@ function Works() {
             <p
               className="GithubCard"
               onClick={() => {
-                window.location.href = data.url;
+                window.open(data.url, "_blank");
               }}
             >
               {data.name}
