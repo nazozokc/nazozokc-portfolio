@@ -25,6 +25,7 @@
 
 .Works .GithubCardCompo .GithubCard {
   color: var(--darkmode-header-normal-color);
+  transition: color 0.3 ease;
   outline: 1px solid #333333;
   border-radius: 7px;
   padding: 35px 20px;
@@ -33,7 +34,5 @@
 
 .Works .GithubCardCompo .GithubCard:hover {
   color: var(--darkmode-text-color);
-  transition: color 0.3 ease;
-  transition: border-bottom 0.3 ease;
   border-bottom: 2px solid #ffffff;
 }
