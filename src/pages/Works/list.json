@@ -23,5 +23,20 @@
     "owner": "nazozokc",
     "name": "nix-flake-generate",
     "url": "https://github.com/nazozokc/nix-flake-generate"
+  },
+  {
+    "owner": "nazozokc",
+    "name": "mybase",
+    "url": "https://github.com/nazozokc/mybase"
+  },
+  {
+    "owner": "nazozokc",
+    "name": "otenki",
+    "url": "https://github.com/nazozokc/otenki"
+  },
+  {
+    "owner": "nazozokc",
+    "name": "samemory",
+    "url": "https://github.com/nazozokc/samemory"
   }
 ]
