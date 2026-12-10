@@ -23,14 +23,13 @@
 
 .Works .GithubCardCompo {
   display: grid;
-  grid-template-columns: repeat(2, max-content);
-  column-gap: 40px;
+  grid-template-columns: repeat(2, 200px);
+  gap: 50px;
   justify-content: center;
 }
 
 .Works .GithubCardCompo .GithubCard {
   color: var(--darkmode-text-color);
-  outline: 1px solid #cccccc;
 }
 
 .Works .GithubCardCompo .GithubCard:hover {

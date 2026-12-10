@@ -17,7 +17,9 @@ function Works() {
         <h3>Github</h3>
         <div className="GithubCardCompo">
           {projects.map((data) => (
-            <p className="GithubCard">{data.name}</p>
+            <link className="GithubCard" href={data.url}>
+              {data.name}
+            </link>
           ))}
         </div>
       </div>
