@@ -17,9 +17,14 @@ function Works() {
         <h3>Github</h3>
         <div className="GithubCardCompo">
           {projects.map((data) => (
-            <a className="GithubCard" href={data.url}>
+            <p
+              className="GithubCard"
+              onClick={() => {
+                window.location.href = data.url;
+              }}
+            >
               {data.name}
-            </a>
+            </p>
           ))}
         </div>
       </div>
