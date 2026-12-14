@@ -6,6 +6,7 @@
       "name": "nazozokc-portfolio",
       "dependencies": {
         "@emotion/react": "^11.14.0",
+        "@ox-content/wasm": "^3.15.0",
         "@types/bun": "^1.4.5",
         "react": "^19.3.1",
         "react-dom": "^19.3.1",
@@ -166,6 +167,8 @@
     "@modelcontextprotocol/core": ["@modelcontextprotocol/core@2.4.0", "", { "dependencies": { "zod": "^4.2.0" } }, "sha512-z8QBKqdfXLPzkLQuG4xp8hrVEMm1PZ1IgxMN2sMbJiFiAKOWXnAzogXn2W4aqIBlP1ea6U5yiqVquvUNM1Cj6Q=="],
 
     "@modelcontextprotocol/server": ["@modelcontextprotocol/server@2.4.0", "", { "dependencies": { "@modelcontextprotocol/core": "2.4.0", "zod": "^4.2.0" } }, "sha512-rgR9yxSaAJ+bcsi/XroT/S2AfPiIWloXAnrdfYSCms9ivVju0ishu/wW0J21Ho6+ZOR1r7RyeRbjiRuF87ix5Q=="],
+
+    "@ox-content/wasm": ["@ox-content/wasm@3.15.0", "", {}, "sha512-DrJDBw75u8b546udIHA/83Q6LuowHz2MWOQ+gxcpJKJvBm2HsuBQqbiCcOA3HTaN/ZRF15iAXIoixXAprRQRvw=="],
 
     "@oxc-project/types": ["@oxc-project/types@0.160.0", "", {}, "sha512-gw4k9syEmnckbOgw2A2FU1TBDdX9hfwV9jEn/uio65pguPzwWiXQS3OIJDMEhv9m06tj9XiEe6RoD0YA+LgreA=="],
 
