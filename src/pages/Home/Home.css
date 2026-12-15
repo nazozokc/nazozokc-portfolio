@@ -1,19 +1,21 @@
-.aboutbox {
+.home-content {
+  display: flex;
   justify-content: center;
-  width: fit-content;
+  gap: 20px;
+  align-items: center;
+}
+
+.homeboxleft,
+.homeboxright {
+  display: flex;
+  justify-content: center;
+  width: 800px;
+  height: 700px;
+  font-size: 30px;
   padding: 0.5em 1em;
   margin: 2em 0;
   font-weight: bold;
-  color: #6091d3;
-  /*文字色*/
-  background: #FFF;
-  border: solid 3px #6091d3;
-  /*線*/
+  color: var(--darkmode-text-color);
+  border: solid 3px var(--darkmode-text-color);
   border-radius: 10px;
-  /*角の丸み*/
-}
-
-.aboutbox p {
-  margin: 0;
-  padding: 0;
 }

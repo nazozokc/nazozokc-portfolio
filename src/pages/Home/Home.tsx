@@ -8,8 +8,13 @@ export function Home() {
 
   return (
     <>
-      <div className="aboutbox">
-        <p>Engineer</p>
+      <div className="home-content">
+        <div className="homeboxright">
+          <p>nazozokc</p>
+        </div>
+        <div className="homeboxleft">
+          <p>Engineer</p>
+        </div>
       </div>
     </>
   );
