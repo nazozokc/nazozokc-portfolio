@@ -1,12 +1,16 @@
 import { useEffect } from "react";
+import "./Home.css";
 
 export function Home() {
   useEffect(() => {
     document.title = "Home | nazozokc";
   });
+
   return (
     <>
-      <h1 className="HomeH1">Home</h1>
+      <div className="aboutbox">
+        <p>Engineer</p>
+      </div>
     </>
   );
 }
