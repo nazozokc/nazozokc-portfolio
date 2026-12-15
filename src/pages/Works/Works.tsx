@@ -1,4 +1,4 @@
-import repos from "./list.json";
+import repos from "../../content/oss/list.json";
 import type { GithubType } from "./type.ts";
 import "./Works.css";
 import { useEffect } from "react";
