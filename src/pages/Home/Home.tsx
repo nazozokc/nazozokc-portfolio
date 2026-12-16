@@ -10,6 +10,11 @@ export function Home() {
     <>
       <div className="home-content">
         <div className="homeboxright">
+          <img
+            src="../../assets/nazozokc-icon.svg"
+            width="150px"
+            height="150px"
+          />
           <p>nazozokc</p>
         </div>
         <div className="homeboxleft">
