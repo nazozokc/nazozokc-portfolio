@@ -24,7 +24,7 @@ function Layout() {
             ))}
             <a
               className="linkIcon"
-              href="https://github.com/nazozokc"
+              href="https://github.com/nazozokc/nazozokc-portfolio"
               target="_blank"
               rel="noreferrer"
             >
