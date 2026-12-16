@@ -6,7 +6,23 @@
   font-family: "JetBrains Mono";
 }
 
-.homeboxleft,
+.homeboxleft {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  width: 800px;
+  height: 700px;
+  font-size: 30px;
+  padding: 0.5em 1em;
+  margin: 2em 0;
+  font-weight: bold;
+  color: var(--darkmode-text-color);
+  border: solid 3px var(--darkmode-text-color);
+  border-radius: 10px;
+}
+
 .homeboxright {
   display: flex;
   justify-content: center;
