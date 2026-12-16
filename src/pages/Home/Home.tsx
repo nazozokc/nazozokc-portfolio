@@ -11,7 +11,7 @@ export function Home() {
     <>
       <div className="home-content">
         <div className="homeboxleft">
-          <img src={nazozokc_icon} width="150px" height="150px" />
+          <img src={nazozokc_icon} width="300px" height="350px" />
           <p>nazozokc</p>
         </div>
         <div className="homeboxleft">
