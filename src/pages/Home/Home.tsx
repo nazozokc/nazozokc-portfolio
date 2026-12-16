@@ -1,4 +1,5 @@
 import { useEffect } from "react";
+import { MarkGithubIcon } from "@primer/octicons-react";
 import nazozokc_icon from "../../assets/nazozokc-icon.png";
 import "./Home.css";
 

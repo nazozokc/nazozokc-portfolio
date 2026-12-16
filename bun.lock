@@ -8,6 +8,8 @@
         "@emotion/react": "^11.14.0",
         "@fontsource/jetbrains-mono": "^5.3.1",
         "@ox-content/wasm": "^3.15.0",
+        "@primer/octicons-react": "^19.43.1",
+        "@primer/primitives": "^11.10.1",
         "@types/bun": "^1.4.5",
         "react": "^19.3.1",
         "react-dom": "^19.3.1",
@@ -174,6 +176,10 @@
     "@ox-content/wasm": ["@ox-content/wasm@3.15.0", "", {}, "sha512-DrJDBw75u8b546udIHA/83Q6LuowHz2MWOQ+gxcpJKJvBm2HsuBQqbiCcOA3HTaN/ZRF15iAXIoixXAprRQRvw=="],
 
     "@oxc-project/types": ["@oxc-project/types@0.160.0", "", {}, "sha512-gw4k9syEmnckbOgw2A2FU1TBDdX9hfwV9jEn/uio65pguPzwWiXQS3OIJDMEhv9m06tj9XiEe6RoD0YA+LgreA=="],
+
+    "@primer/octicons-react": ["@primer/octicons-react@19.43.1", "", { "peerDependencies": { "react": ">=16.3" } }, "sha512-04FQ5Dy8hLVxvI+MHN3fuyt6/OokHSuQSKmPelHTJ0lczcQU1tPak+yBD+eWLOYitHpRcsM9LyneR2sCdIpYQQ=="],
+
+    "@primer/primitives": ["@primer/primitives@11.10.1", "", {}, "sha512-JY18zbxWucJx0xbUlVjYl1fER2jRadMhZPkbHada2fbNicnjdkEWtuoilIPbEYE7qFc+kqWpO8mGoYPyexVbvw=="],
 
     "@remix-run/route-pattern": ["@remix-run/route-pattern@0.22.1", "", {}, "sha512-czdGJWh09Lapvcqt7Vb09KlrU2PhRJ8xQaI+AItTuD9aDJ5MAgxnS38lnys6Ll+6RJEqPiaUqTwIQhVLwFvv+w=="],
 
