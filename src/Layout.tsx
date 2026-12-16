@@ -1,4 +1,5 @@
 import { Outlet, NavLink } from "react-router-dom";
+import { MarkGithubIcon } from "@primer/octicons-react";
 import "./styles/Header.css";
 import "./styles/App.css";
 
@@ -17,12 +18,18 @@ function Layout() {
         <nav>
           <ul className="nav-links">
             {pages.map((data) => (
-              <>
-                <li>
-                  <NavLink to={data.link}>{data.name}</NavLink>
-                </li>
-              </>
+              <li>
+                <NavLink to={data.link}>{data.name}</NavLink>
+              </li>
             ))}
+            <a
+              className="linkIcon"
+              href="https://github.com/nazozokc"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <MarkGithubIcon size={20} fill="#f6f8fa" />
+            </a>
           </ul>
         </nav>
       </header>
