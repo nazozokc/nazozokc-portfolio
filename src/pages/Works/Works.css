@@ -1,3 +1,7 @@
+.sidebar {
+  color: var(--darkmode-text-color);
+}
+
 .Works {
   font-family: "JetBrains Mono";
 }
